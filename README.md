@@ -1,0 +1,1 @@
+# Derdime-Ayet-Privacy-Policy
